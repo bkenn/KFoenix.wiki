@@ -7,7 +7,7 @@ import javafx.geometry.Pos
 import javafx.scene.paint.Color
 import tornadofx.*
 
-class JFXButtonTestApp2 : App(Main::class, CustomStyles::class) {
+class TestApp: App(Main::class, CustomStyles::class) {
 
     class Main : View() {
 
