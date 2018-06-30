@@ -1,7 +1,7 @@
 Welcome to the KFoenix wiki!
 
 ## Basic Components
-* Button
+* [Button](Button)
 * Check Box
 * Combo Box
 * Hamburger
