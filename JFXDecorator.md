@@ -11,7 +11,7 @@ class JFXDecoratorEventBusTestApp : App(Main::class, MyStyles::class) {
     class Main: View() {
         override val root = jfxdecorator(First::class) {
             subscribe<ReplaceContentEvent<UIComponent>> {
-                setContent(find(it.uiComponent, it.findScope).root)
+                setContent(find(it.uiComponent, it.findScope).root) // receive component and what scope to find it in
             }
         }
     }
@@ -22,7 +22,7 @@ class JFXDecoratorEventBusTestApp : App(Main::class, MyStyles::class) {
             label("First").addClass(MyStyles.title)
             jfxbutton("Switch") {
                 addClass(MyStyles.switchBtn)
-                action { fire(ReplaceContentEvent(Second::class)) }
+                action { fire(ReplaceContentEvent(Second::class)) } // fire event to replace decorators content
             }
         }
     }
@@ -33,7 +33,7 @@ class JFXDecoratorEventBusTestApp : App(Main::class, MyStyles::class) {
             label("Second").addClass(MyStyles.title)
             jfxbutton("Switch", btnType = JFXButton.ButtonType.RAISED) {
                 addClass(MyStyles.switchBtn)
-                action { fire(ReplaceContentEvent(First::class)) }
+                action { fire(ReplaceContentEvent(First::class)) } // fire event to replace decorators content
             }
         }
     }
