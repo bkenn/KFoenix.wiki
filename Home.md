@@ -4,6 +4,7 @@ Welcome to the KFoenix wiki!
 * [Button](Button)
 * [CheckBox](CheckBox)
 * [ComboBox](ComboBox)
+* [DatePicker](DatePicker)
 * Hamburger
 * Input Fields
 * Progress Bar
