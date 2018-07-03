@@ -67,7 +67,7 @@ class JFXCheckBoxTestApp : App(Main::class, MyStyles::class) {
             customerBtn {
                 backgroundColor += Color.TRANSPARENT
                 jfxRippler {
-                    unsafe("-jfx-rippler-fill", Color.GRAY)
+                     jfxRipplerFill.value = Color.GRAY
                 }
             }
         }
