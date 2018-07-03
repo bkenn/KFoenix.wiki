@@ -2,8 +2,8 @@ Welcome to the KFoenix wiki!
 
 ## Basic Components
 * [Button](Button)
-* [Check Box](Check Box)
-* [Combo Box](Combo Box)
+* [CheckBox](CheckBox)
+* [ComboBox](ComboBox)
 * Hamburger
 * Input Fields
 * Progress Bar
