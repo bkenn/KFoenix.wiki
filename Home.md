@@ -17,7 +17,7 @@ Welcome to the KFoenix wiki!
 
 ## Advanced Components
 * Badge
-* Decorator
+* [Decorator](Decorator)
 * Dialog
 * List View
 * Masonry
