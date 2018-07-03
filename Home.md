@@ -1,4 +1,4 @@
-Welcome to the KFoenix wiki!
+Welcome to the KFoenix wiki! This is a work-in-progress. I will be updating with examples and explanations. If you are interested in the internals of the components consider the resources of JFoenix. All this library is a wrapper for JFoenix.
 
 ## Basic Components
 * [Button](Button)
