@@ -71,7 +71,6 @@ class JFXCheckBoxTestApp : App(Main::class, MyStyles::class) {
                 }
             }
         }
-    }
 }
 
 ```
