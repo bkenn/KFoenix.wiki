@@ -11,7 +11,7 @@ class JFXDecoratorEventBusTestApp : App(Main::class, MyStyles::class) {
     class Main: View() {
         override val root = jfxdecorator(First::class) {
             subscribe<ReplaceContentEvent<UIComponent>> {
-                setContent(find(it.uiComponent).root)
+                setContent(find(it.uiComponent, it.findScope).root)
             }
         }
     }
