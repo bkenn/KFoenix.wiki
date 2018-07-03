@@ -44,7 +44,6 @@ class JFXCheckBoxTestApp : App(Main::class, MyStyles::class) {
         }
 
         init {
-            /* Must place default styling first. Will overwrite more specific styling */
             jfxButton {
                 backgroundColor += defaultColor
                 textFill = Color.WHITE
